@@ -1,5 +1,8 @@
 const isEnglish = document.documentElement.lang === 'en';
-const page = location.pathname.split('/').pop() || 'index.html';
+const pageName = location.pathname.split('/').filter(Boolean).pop();
+const page = !pageName || (isEnglish && pageName === 'en')
+  ? 'index.html'
+  : pageName.endsWith('.html') ? pageName : `${pageName}.html`;
 const media = filename => (isEnglish ? '../assets/' : 'assets/') + encodeURIComponent(filename);
 const picture = (filename, alt, attributes = '') => `<img src="${media(filename)}" alt="${alt}" ${attributes}>`;
 
