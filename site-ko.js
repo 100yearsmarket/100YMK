@@ -81,7 +81,7 @@ function tavern() {
         </div>
       </div>
       <section id="tavern-details" aria-label="백년주막 제품 상세 안내">
-        ${picture('261121상세페이지01.png', '백년주막 막걸리 파우더 상세 안내 1', 'width="860" height="4930" loading="lazy"')}
+        ${picture('makgeolli-details-01-ko-v2.png', '백년주막 막걸리 파우더 상세 안내 1', 'width="860" height="4930" loading="lazy"')}
         ${picture('261121상세페이지02.png', '백년주막 막걸리 파우더 상세 안내 2', 'width="860" height="5048" loading="lazy"')}
       </section>
     </div></section>`;

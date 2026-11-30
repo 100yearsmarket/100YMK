@@ -81,7 +81,7 @@ function tavern() {
         </div>
       </div>
       <section id="tavern-details" aria-label="Baeknyeon Tavern product details">
-        ${picture('makgeolli-details-01-en.png', 'Baeknyeon Tavern makgeolli powder product details 1', 'width="860" height="4930" loading="lazy"')}
+        ${picture('makgeolli-details-01-en-v2.png', 'Baeknyeon Tavern makgeolli powder product details 1', 'width="860" height="4930" loading="lazy"')}
         ${picture('makgeolli-details-02-en.png', 'Baeknyeon Tavern makgeolli powder product details 2', 'width="860" height="5048" loading="lazy"')}
       </section>
     </div></section>`;
