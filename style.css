@@ -139,7 +139,7 @@ html[lang="en"] .hero{grid-template-columns:minmax(0,44fr) minmax(0,56fr)}
 .tavern-ingredients li+li{border-inline-start:1px solid #a52542}
 .tavern-details-link{display:inline-block;padding:8px 20px;border-radius:999px;background:#a52542;color:#fff;font-size:clamp(16px,2vw,21px);font-weight:700}
 .tavern-details-link:hover{background:#86213a;color:#fff}
-.tavern-details-image-link{display:block;width:min(100%,260px)}
+.tavern-details-image-link{display:block;width:min(100%,225px)}
 .tavern-details-image-link:hover img{filter:brightness(.9)}
 #tavern-details{scroll-margin-top:24px}
 @media(max-width:650px){
