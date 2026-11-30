@@ -77,12 +77,12 @@ function tavern() {
             <li>100% Korean rice</li>
             <li>1.5% prickly pear powder</li>
           </ul>
-          <a class="tavern-details-link" href="#tavern-details">View Product Details <span aria-hidden="true">⬇</span></a>
+          <a class="tavern-details-image-link" href="#tavern-details">${picture('makgeolli-details-button-en.png', 'View Product Details', 'width="1563" height="247"')}</a>
         </div>
       </div>
       <section id="tavern-details" aria-label="Baeknyeon Tavern product details">
-        ${picture('261121상세페이지01.png', 'Baeknyeon Tavern makgeolli powder product details 1', 'width="860" height="4930" loading="lazy"')}
-        ${picture('261121상세페이지02.png', 'Baeknyeon Tavern makgeolli powder product details 2', 'width="860" height="5048" loading="lazy"')}
+        ${picture('makgeolli-details-01-en.png', 'Baeknyeon Tavern makgeolli powder product details 1', 'width="860" height="4930" loading="lazy"')}
+        ${picture('makgeolli-details-02-en.png', 'Baeknyeon Tavern makgeolli powder product details 2', 'width="860" height="5048" loading="lazy"')}
       </section>
     </div></section>`;
 }
